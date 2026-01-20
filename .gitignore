@@ -1,0 +1,9 @@
+data/raw/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.env
+*.pbix
+etl/test_extract.py
+etl/test_transform.py
