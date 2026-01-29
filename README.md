@@ -237,3 +237,6 @@ Available at: [kaggle.com/datasets/wordsforthewise/lending-club](https://www.kag
 **Rhythm Goyal**  
 B.Tech, NIT Jalandhar · CFA Level I (Passed)  
 [linkedin.com/in/rhythm-goyal-a14a53263](https://www.linkedin.com/in/rhythm-goyal-a14a53263/) · [github.com/rhythmgoyal11](https://github.com/rhythmgoyal11)
+
+
+*Last updated: January 2026*
